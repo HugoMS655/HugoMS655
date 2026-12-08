@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**HugoMS655/HugoMS655** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Hugo! 👋
 
-Here are some ideas to get you started:
+### Recent Bachelor's Graduate | Aspiring Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a recent graduate starting my journey in software development. I'm passionate about technology, problem-solving, and continuously learning new things.
+
+Currently, I'm working through **[The Odin Project](https://www.theodinproject.com/)**, building projects and strengthening my programming skills along the way.
+
+### Currently Learning
+
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- Web Development
+
+### My Goals
+
+- Improve my programming and problem-solving skills.
+- Build projects and gain practical experience.
+- Explore new technologies and tools.
+- Contribute to open-source projects.
+- Grow as a software developer.
+
+
+

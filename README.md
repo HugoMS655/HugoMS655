@@ -7,39 +7,24 @@ I'm a recent graduate starting my journey in software development. I'm passionat
 
 Currently, I'm working through **[The Odin Project](https://www.theodinproject.com/)**, building projects and strengthening my programming skills along the way.
 
+
 ### Tech Stack
 
-**Programming Languages**
-- Java
-- JavaScript
-- TypeScript
-- Python
+**Languages:** Java, JavaScript, TypeScript, Python.
 
-**Frontend Development**
-- HTML5
-- CSS3
-- React
-- Vite
+**Frontend:** HTML5, CSS3, React, Vite.
 
-**Backend Development**
-- Spring Boot
+**Backend:** Spring Boot.
 
-**Databases & Backend Services**
-- PostgreSQL
-- Oracle SQL
-- Supabase
+**Databases & Backend Services:** PostgreSQL, Oracle SQL, Supabase.
 
-**Tools & Build Systems**
-- Git & GitHub
-- Docker
-- Maven
-- Webpack
-- IntelliJ IDEA
-- Visual Studio Code
+**Tools & Build Systems:** Git, GitHub, Docker, Maven, Webpack, IntelliJ IDEA, VS Code.
 
-**Cloud & Mobile Development**
-- Google Cloud Platform (GCP)
-- Flutter
+**Cloud & Mobile:** Google Cloud Platform (GCP), Flutter.
+
+### Currently Exploring
+
+Full-Stack Web Development, React, TypeScript, and backend development.
 
 ### My Goals
 
